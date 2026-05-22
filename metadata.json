@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A beautiful online calculator with standard and scientific modes, reactive keyboard shortcuts, and calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
